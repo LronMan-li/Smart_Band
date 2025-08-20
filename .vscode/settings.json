@@ -1,0 +1,13 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "e:\\ESP32_IDF\\Container_Directory\\v5.2.5\\esp-idf",
+  "idf.pythonInstallPath": "e:\\ESP32_IDF\\Tools_Directory\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM13",
+  "idf.toolsPathWin": "e:\\ESP32_IDF\\Tools_Directory\\.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  }
+}

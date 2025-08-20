@@ -1,0 +1,2 @@
+source E:/Code/ESP32/IDF/Smart_Band/build/bootloader/gdbinit/symbols
+source E:/Code/ESP32/IDF/Smart_Band/build/bootloader/gdbinit/connect
